@@ -1,0 +1,10 @@
+{
+	"name": "tangible",
+	"version": "1.0.0",
+	"description": "Build a product page whose product can be turned with a finger: from one idea, over a simple model and one realistic picture, to a checked and published page.",
+	"author": {"name": "SafiStack", "url": "https://safistack.netlify.app"},
+	"homepage": "https://github.com/bakrsafiwork/tangible",
+	"repository": "https://github.com/bakrsafiwork/tangible",
+	"license": "MIT",
+	"keywords": ["website", "product page", "3d", "three.js", "ecommerce", "interactive", "landing page"]
+}

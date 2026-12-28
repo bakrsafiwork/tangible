@@ -1,0 +1,8 @@
+{
+	"name": "safistack",
+	"description": "Skills by SafiStack for product pages people can touch.",
+	"owner": {"name": "SafiStack", "url": "https://safistack.netlify.app"},
+	"plugins": [
+		{"name": "tangible", "source": "./", "description": "Build a product page whose product can be turned with a finger, from one idea to a published page."}
+	]
+}

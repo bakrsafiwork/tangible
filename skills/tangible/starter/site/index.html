@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kob, a cup you can turn</title>
+<meta name="description" content="A stoneware cup for 260 ml. Turn it with your finger and see how far your coffee fills it.">
+<meta name="theme-color" content="#DAD5CC">
+<link rel="icon" href="img/icon.svg">
+<link rel="preload" as="font" type="font/woff2" href="fonts/Mada.woff2" crossorigin>
+<link rel="preload" as="image" href="img/photo.webp" imagesrcset="img/photo-s.webp 900w, img/photo.webp 1600w" imagesizes="(max-width: 760px) 176vw, 100vw">
+<link rel="modulepreload" href="lib/three.js">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="mark" href="./" aria-label="Kob, home">kob</a><a class="plain" href="#order">Order</a></header>
+<main>
+	<div class="say">
+		<h1>Does your coffee fit?</h1>
+		<p>Pick what you drink. The line on the cup shows how far it fills.</p>
+	</div>
+	<div class="stage" data-tangible aria-label="The cup. Drag to turn it">
+		<img src="img/photo.webp" srcset="img/photo-s.webp 900w, img/photo.webp 1600w" sizes="(max-width: 760px) 176vw, 100vw" width="1600" height="900" alt="A cream stoneware cup with a bare clay foot and a round handle" fetchpriority="high">
+		<svg class="level" aria-hidden="true"><path/></svg>
+	</div>
+	<div class="ask">
+		<fieldset><legend>You drink</legend>
+			<label><input type="radio" name="drink" value="60"><span>Espresso</span></label>
+			<label><input type="radio" name="drink" value="160" checked><span>Flat white</span></label>
+			<label><input type="radio" name="drink" value="240"><span>Filter</span></label>
+		</fieldset>
+		<p class="answer" aria-live="polite"><b><span id="ml">160</span> ml</b><span id="room"></span></p>
+	</div>
+	<div class="buy" id="order">
+		<dl><div><dt>Width</dt><dd>81 mm</dd></div><div><dt>Height</dt><dd>76 mm</dd></div><div><dt>To the rim</dt><dd>260 ml</dd></div></dl>
+		<a class="button" href="mailto:hello@example.com?subject=One%20cup">Order this cup</a>
+	</div>
+</main>
+<footer><p>An example made with <a href="https://github.com/bakrsafiwork/tangible">tangible</a>. The cup is not for sale.</p></footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
